@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
+  <id>https://brugarbb.github.io/p12-garcia-bruno/</id>
+  <title>El blog de Bruno</title>
+  <subtitle>Cosas de las vacaciones, apuntes y algún que otro juego. Práctica de LMSGI.</subtitle>
+  <updated>2026-12-30T11:18:42+01:00</updated>
+  <author>
+    <name>Bruno García</name>
+  </author>
+  <link href="https://brugarbb.github.io/p12-garcia-bruno/" rel="alternate" type="text/html"/>
+  <link href="https://brugarbb.github.io/p12-garcia-bruno/atom.xml" rel="self" type="application/atom+xml"/>
+
+  <entry>
+    <id>urn:p12-garcia-bruno:post-06-fin-anio</id>
+    <title>Fin de año y vuelta a clase</title>
+    <updated>2026-12-30T11:18:42+01:00</updated>
+    <published>2026-12-30T11:18:42+01:00</published>
+    <link href="https://brugarbb.github.io/p12-garcia-bruno/entradas/2026-12-30-propositos-daw.html"/>
+    <summary>Se acaba diciembre. Un poco de balance del primer trimestre y a ver si no me lío con los commits.</summary>
+    <content type="html">&lt;p&gt;Se acaba diciembre. Un poco de balance del primer trimestre y a ver si no me lío con los commits.&lt;/p&gt;</content>
+  </entry>
+
+  <entry>
+    <id>urn:p12-garcia-bruno:post-05-resumen26</id>
+    <title>Lo que más he escuchado y jugado este año</title>
+    <updated>2026-12-28T19:43:10+01:00</updated>
+    <published>2026-12-28T19:43:10+01:00</published>
+    <link href="https://brugarbb.github.io/p12-garcia-bruno/entradas/2026-12-28-resumen-2026.html"/>
+    <summary>Lista rápida sin mucho orden de discos y juegos que me han salvado el 2026.</summary>
+  </entry>
+
+  <entry>
+    <id>urn:p12-garcia-bruno:post-04-navidad</id>
+    <title>Navidad y perder runas</title>
+    <updated>2026-12-25T17:12:05+01:00</updated>
+    <published>2026-12-25T17:12:05+01:00</published>
+    <link href="https://brugarbb.github.io/p12-garcia-bruno/entradas/2026-12-25-navidad-souls.html"/>
+    <summary>Sobremesa del 25. Me confío con un boss al que le quedaba un toque y me voy a dormir cabreado.</summary>
+  </entry>
+
+  <entry>
+    <id>urn:p12-garcia-bruno:post-03-guitarra</id>
+    <title>Peleándome con afinaciones raras</title>
+    <updated>2026-12-22T20:07:33+01:00</updated>
+    <published>2026-12-22T20:07:33+01:00</published>
+    <link href="https://brugarbb.github.io/p12-garcia-bruno/entradas/2026-12-22-reverb-midwest.html"/>
+    <summary>He afinado la guitarra distinto y ahora no me acuerdo de dónde caen las quintas, pero suena guay.</summary>
+  </entry>
+
+  <entry>
+    <id>urn:p12-garcia-bruno:post-02-indies</id>
+    <title>Dos indies cortos para estas fiestas</title>
+    <updated>2026-12-19T12:34:51+01:00</updated>
+    <published>2026-12-19T12:34:51+01:00</published>
+    <link href="https://brugarbb.github.io/p12-garcia-bruno/entradas/2026-12-19-indies.html"/>
+    <summary>Por si queréis algo que no dure 100 horas para desconectar un rato de Eclipse.</summary>
+  </entry>
+
+  <entry>
+    <id>urn:p12-garcia-bruno:post-01-hola</id>
+    <title>Primera entrada (prueba)</title>
+    <updated>2026-12-16T10:21:19+01:00</updated>
+    <published>2026-12-16T10:21:19+01:00</published>
+    <link href="https://brugarbb.github.io/p12-garcia-bruno/entradas/2026-12-16-hola.html"/>
+    <summary>Subo esto desde clase para probar que funciona GitHub Pages y el canal RSS.</summary>
+  </entry>
+</feed>

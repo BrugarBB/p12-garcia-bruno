@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>El blog de Bruno</title>
+    <link>https://brugarbb.github.io/p12-garcia-bruno/</link>
+    <description>Cosas de las vacaciones, apuntes y algún que otro juego. Práctica de LMSGI.</description>
+    <language>es-es</language>
+    <lastBuildDate>Wed, 30 Dec 2026 11:18:42 +0100</lastBuildDate>
+    <atom:link href="https://brugarbb.github.io/p12-garcia-bruno/rss.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>Fin de año y vuelta a clase</title>
+      <link>https://brugarbb.github.io/p12-garcia-bruno/entradas/2026-12-30-propositos-daw.html</link>
+      <guid isPermaLink="false">post-06-fin-anio</guid>
+      <pubDate>Wed, 30 Dec 2026 11:18:42 +0100</pubDate>
+      <description><![CDATA[<p>Se acaba diciembre. Un poco de balance del primer trimestre y a ver si no me lío con los commits.</p><p><img src="https://brugarbb.github.io/p12-garcia-bruno/img/foto1.jpg" alt="Escritorio con el portátil" /></p>]]></description>
+    </item>
+
+    <item>
+      <title>Lo que más he escuchado y jugado este año</title>
+      <link>https://brugarbb.github.io/p12-garcia-bruno/entradas/2026-12-28-resumen-2026.html</link>
+      <guid isPermaLink="false">post-05-resumen26</guid>
+      <pubDate>Mon, 28 Dec 2026 19:43:10 +0100</pubDate>
+      <description>Lista rápida sin mucho orden de discos y juegos que me han salvado el 2026.</description>
+    </item>
+
+    <item>
+      <title>Navidad y perder runas</title>
+      <link>https://brugarbb.github.io/p12-garcia-bruno/entradas/2026-12-25-navidad-souls.html</link>
+      <guid isPermaLink="false">post-04-navidad</guid>
+      <pubDate>Fri, 25 Dec 2026 17:12:05 +0100</pubDate>
+      <description>Sobremesa del 25. Me confío con un boss al que le quedaba un toque y me voy a dormir cabreado.</description>
+    </item>
+
+    <item>
+      <title>Peleándome con afinaciones raras</title>
+      <link>https://brugarbb.github.io/p12-garcia-bruno/entradas/2026-12-22-reverb-midwest.html</link>
+      <guid isPermaLink="false">post-03-guitarra</guid>
+      <pubDate>Tue, 22 Dec 2026 20:07:33 +0100</pubDate>
+      <description>He afinado la guitarra distinto y ahora no me acuerdo de dónde caen las quintas, pero suena guay.</description>
+    </item>
+
+    <item>
+      <title>Dos indies cortos para estas fiestas</title>
+      <link>https://brugarbb.github.io/p12-garcia-bruno/entradas/2026-12-19-indies.html</link>
+      <guid isPermaLink="false">post-02-indies</guid>
+      <pubDate>Sat, 19 Dec 2026 12:34:51 +0100</pubDate>
+      <description>Por si queréis algo que no dure 100 horas para desconectar un rato de Eclipse.</description>
+    </item>
+
+    <item>
+      <title>Primera entrada (prueba)</title>
+      <link>https://brugarbb.github.io/p12-garcia-bruno/entradas/2026-12-16-hola.html</link>
+      <guid isPermaLink="false">post-01-hola</guid>
+      <pubDate>Wed, 16 Dec 2026 10:21:19 +0100</pubDate>
+      <description>Subo esto desde clase para probar que funciona GitHub Pages y el canal RSS.</description>
+    </item>
+  </channel>
+</rss>
