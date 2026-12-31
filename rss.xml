@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>El blog de Bruno</title>
+    <title>BrugarBBlog</title>
     <link>https://brugarbb.github.io/p12-garcia-bruno/</link>
     <description>Cosas de las vacaciones, apuntes y algún que otro juego. Práctica de LMSGI.</description>
     <language>es-es</language>
@@ -25,7 +25,7 @@
     </item>
 
     <item>
-      <title>Navidad y perder runas</title>
+      <title>Navidad y perder almas</title>
       <link>https://brugarbb.github.io/p12-garcia-bruno/entradas/2026-12-25-navidad-souls.html</link>
       <guid isPermaLink="false">post-04-navidad</guid>
       <pubDate>Fri, 25 Dec 2026 17:12:05 +0100</pubDate>
@@ -33,8 +33,8 @@
     </item>
 
     <item>
-      <title>Peleándome con afinaciones raras</title>
-      <link>https://brugarbb.github.io/p12-garcia-bruno/entradas/2026-12-22-reverb-midwest.html</link>
+      <title>Aprendiendo afinaciones emo</title>
+      <link>https://brugarbb.github.io/p12-garcia-bruno/entradas/2026-12-22-afinaciones.html</link>
       <guid isPermaLink="false">post-03-guitarra</guid>
       <pubDate>Tue, 22 Dec 2026 20:07:33 +0100</pubDate>
       <description>He afinado la guitarra distinto y ahora no me acuerdo de dónde caen las quintas, pero suena guay.</description>
@@ -49,7 +49,7 @@
     </item>
 
     <item>
-      <title>Primera entrada (prueba)</title>
+      <title>Primera entrada</title>
       <link>https://brugarbb.github.io/p12-garcia-bruno/entradas/2026-12-16-hola.html</link>
       <guid isPermaLink="false">post-01-hola</guid>
       <pubDate>Wed, 16 Dec 2026 10:21:19 +0100</pubDate>

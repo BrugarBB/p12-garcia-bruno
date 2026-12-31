@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <id>https://brugarbb.github.io/p12-garcia-bruno/</id>
-  <title>El blog de Bruno</title>
-  <subtitle>Cosas de las vacaciones, apuntes y algún que otro juego. Práctica de LMSGI.</subtitle>
+  <title>BrugarBBlog</title>
+  <subtitle>Cosas de las vacaciones, apuntes y algún que otro juego.</subtitle>
   <updated>2026-12-30T11:18:42+01:00</updated>
   <author>
     <name>Bruno García</name>
@@ -40,10 +40,10 @@
 
   <entry>
     <id>urn:p12-garcia-bruno:post-03-guitarra</id>
-    <title>Peleándome con afinaciones raras</title>
+    <title>Aprendiendo afinaciones emo</title>
     <updated>2026-12-22T20:07:33+01:00</updated>
     <published>2026-12-22T20:07:33+01:00</published>
-    <link href="https://brugarbb.github.io/p12-garcia-bruno/entradas/2026-12-22-reverb-midwest.html"/>
+    <link href="https://brugarbb.github.io/p12-garcia-bruno/entradas/2026-12-22-afinaciones.html"/>
     <summary>He afinado la guitarra distinto y ahora no me acuerdo de dónde caen las quintas, pero suena guay.</summary>
   </entry>
 
@@ -58,7 +58,7 @@
 
   <entry>
     <id>urn:p12-garcia-bruno:post-01-hola</id>
-    <title>Primera entrada (prueba)</title>
+    <title>Primera entrada</title>
     <updated>2026-12-16T10:21:19+01:00</updated>
     <published>2026-12-16T10:21:19+01:00</published>
     <link href="https://brugarbb.github.io/p12-garcia-bruno/entradas/2026-12-16-hola.html"/>
